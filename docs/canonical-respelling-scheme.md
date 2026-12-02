@@ -58,7 +58,9 @@ The scheme intentionally favors readable, stable spellings over preserving every
 The canonical standalone mapping for `aɪ` remains `eye`.
 When it follows a consonant in an open syllable, the vowel uses `y` or a familiar equivalent (`ˈmaɪ → MY`, `ˈhaɪ → HIGH`).
 Common closed syllables use conventional rimes: `ˈlaɪn → LINE`, `ˈnaɪt → NIGHT`, and `ˈɹaɪd → RIDE`.
-The usual ending for `/aɪld/` is `iled` (`ˈfaɪld → FILED`). Syllables beginning with exactly `/tʃ/`, `/m/`, or `/w/` use `ild` (`ˈtʃaɪld → CHILD`, `ˈmaɪld → MILD`, `ˈwaɪld → WILD`); those with the onset `/st/` use `yled` (`ˈstaɪld → STYLED`).
+The usual ending for `/aɪld/` is `iled` (`ˈfaɪld → FILED`).
+Use `ild` when the entire syllable onset respells as `ch`, `m`, or `w`: for example, `ˈtʃaɪld → CHILD`, `ˈɱaɪld → MILD`, and `ˈwaɪld → WILD`.
+An onset that respells as `st` takes `yled` (`ˈstaɪld → STYLED`).
 Safe consonant aliases participate in the same coda rule, so `ˈmaɪɫ` and `ˈmaɪl` both become `MILE`.
 Ignored marks inside an otherwise empty optional group are discarded before choosing a PRICE spelling, so `ˈhaɪ(ː)` remains `HIGH`.
 These spellings represent phonemes, not a dictionary lookup or a promise to reconstruct a word's original spelling.
@@ -72,7 +74,8 @@ Vowel length is not encoded in the respelling. A standalone length mark (`ː`) i
 
 ## Rhotic vowels
 
-The tables below apply when no vowel immediately follows the `r`. Before another vowel, the converter reads `r` as a separate consonant: compare `ɜr → ur` with `ɜri → uhree`.
+The converter reads `r` as a separate consonant if a recognized vowel chunk starts immediately after it: compare `ɜr → ur` with `ɜri → uhree`.
+The chunk can contain more than one symbol: `j` alone is a consonant (`ɜrj → ury`), but `ju` is a vowel chunk (`ɜrju → uhrew`).
 
 Ordinary vowel-plus-`r` forms are compositional: use the canonical base-vowel spelling and append `r`.
 
