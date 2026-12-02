@@ -14,7 +14,9 @@ Primary stress (`ˈ`) uppercases the following syllable. For example, `ˈstrɪkt
 
 Secondary stress (`ˌ`) ends any pending primary-stress capitalization but has no visible marker of its own. For example, `ˈæbˌstrækt` becomes `ABstrakt`.
 
-Explicit syllable boundaries written as a period or space become a space in the output, except immediately before a syllabic consonant, when no space is emitted. Inferred syllable boundaries affect syllable structure and stress, but do not insert spaces. For example, `kæt.ər.pɪl.ər` becomes `kat er pihl er`.
+An explicit syllable boundary (period or space) normally becomes a space: `kæt.ər.pɪl.ər → kat er pihl er`.
+Neither separator produces a space immediately before a [syllabic consonant](#syllabic-and-non-syllabic-marks). A period, but not a space, also disappears in the [PRICE sequence `aɪ.ɚ`](#diphthongs-and-vowel-sequences).
+Inferred syllable boundaries affect stress but do not insert spaces.
 
 Literal IPA wrappers `/`, `[`, and `]` are preserved.
 
@@ -56,7 +58,7 @@ The scheme intentionally favors readable, stable spellings over preserving every
 The canonical standalone mapping for `aɪ` remains `eye`.
 When it follows a consonant in an open syllable, the vowel uses `y` or a familiar equivalent (`ˈmaɪ → MY`, `ˈhaɪ → HIGH`).
 Common closed syllables use conventional rimes: `ˈlaɪn → LINE`, `ˈnaɪt → NIGHT`, and `ˈɹaɪd → RIDE`.
-For `/aɪld/`, the general `iled` ending keeps the PRICE vowel readable (`ˈfaɪld → FILED`); familiar `ild` forms such as `ˈtʃaɪld → CHILD`, `ˈmaɪld → MILD`, and `ˈwaɪld → WILD` have explicit exceptions.
+The usual ending for `/aɪld/` is `iled` (`ˈfaɪld → FILED`). Syllables beginning with exactly `/tʃ/`, `/m/`, or `/w/` use `ild` (`ˈtʃaɪld → CHILD`, `ˈmaɪld → MILD`, `ˈwaɪld → WILD`); those with the onset `/st/` use `yled` (`ˈstaɪld → STYLED`).
 Safe consonant aliases participate in the same coda rule, so `ˈmaɪɫ` and `ˈmaɪl` both become `MILE`.
 Ignored marks inside an otherwise empty optional group are discarded before choosing a PRICE spelling, so `ˈhaɪ(ː)` remains `HIGH`.
 These spellings represent phonemes, not a dictionary lookup or a promise to reconstruct a word's original spelling.
@@ -69,6 +71,8 @@ For example, `ˈflaʊ.ɚ.ɪŋ → FLAU er ihng` and `ˈaʊ̯tˌbaʊnd → AUTbau
 Vowel length is not encoded in the respelling. A standalone length mark (`ː`) is accepted but does not change the canonical output, so pairs such as `i`/`iː` and `u`/`uː` share `ee` and `oo`.
 
 ## Rhotic vowels
+
+The tables below apply when no vowel immediately follows the `r`. Before another vowel, the converter reads `r` as a separate consonant: compare `ɜr → ur` with `ɜri → uhree`.
 
 Ordinary vowel-plus-`r` forms are compositional: use the canonical base-vowel spelling and append `r`.
 
@@ -132,7 +136,7 @@ Syllabicity is structural, not decorative.
 
 The syllabic marks U+030D and U+0329 can turn a consonant into a syllable nucleus. English-facing respellings give syllabic consonants a readable `uh` nucleus: `/ˈɹiːd͡ʒn̩/` becomes `/REEJuhn/`.
 
-When a period or space directly precedes a syllabic consonant, the syllabic ending is joined to the preceding respelling without a space. For example, `/ˈɹɪð.m̩/` becomes `/RIHDHuhm/` and `/ˈsʌd.n̩/` becomes `/SUHDuhn/`. Inferred syllable boundaries keep the consonants before syllabic nuclei in the preceding stressed syllable, matching explicit-boundary casing. Other explicit syllable boundaries retain their spaces.
+When a period or space directly precedes a syllabic consonant, the syllabic ending is joined to the preceding respelling without a space. For example, `/ˈɹɪð.m̩/` becomes `/RIHDHuhm/` and `/ˈsʌd.n̩/` becomes `/SUHDuhn/`. Inferred syllable boundaries keep the consonants before syllabic nuclei in the preceding stressed syllable, matching explicit-boundary casing.
 
 The non-syllabic mark U+032F keeps a marked vowel component inside the preceding nucleus. This can affect stress propagation. For example, `ˈɛə̯` becomes `EHUH`, while the unmarked `ˈɛə` becomes `EHuh`.
 
