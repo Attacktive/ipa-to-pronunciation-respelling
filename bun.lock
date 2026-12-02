@@ -3,7 +3,7 @@
   "configVersion": 1,
   "workspaces": {
     "": {
-      "name": "ipa-to-pronunciation-respelling",
+      "name": "ipa-respeller",
       "dependencies": {
         "random-words": "^2.0.1",
       },

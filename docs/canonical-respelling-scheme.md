@@ -1,6 +1,6 @@
 # Canonical pronunciation respelling scheme
 
-This document defines the canonical IPA-to-pronunciation-respelling scheme used by this project.
+This document defines the canonical pronunciation respelling scheme used by IPA Respeller.
 
 The scheme is English-facing and project-owned. The Wikipedia pronunciation respelling key and Dictionary.com's IPA key informed its development, but neither external key is normative. The converter emits one canonical respelling for each accepted input; alternative spellings retained in mapping metadata are not emitted.
 

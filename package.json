@@ -1,5 +1,5 @@
 {
-	"name": "ipa-to-pronunciation-respelling",
+	"name": "ipa-respeller",
 	"version": "3.5.3",
 	"description": "Respells IPA (International Phonetic Alphabet).",
 	"scripts": {
@@ -15,9 +15,9 @@
 		"url": "http://github.attacktive.xyz"
 	},
 	"license": "MIT",
-	"homepage": "https://github.com/Attacktive/ipa-to-pronunciation-respelling.git",
+	"homepage": "https://github.com/Attacktive/ipa-respeller",
 	"bugs": {
-		"url": "https://github.com/Attacktive/ipa-to-pronunciation-respelling/issues",
+		"url": "https://github.com/Attacktive/ipa-respeller/issues",
 		"email": "tribute2pantera@gmail.com"
 	},
 	"keywords": [
